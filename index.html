@@ -3,53 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mason Carter’s personal website and digital marketing coursework at Fairfield University.">
-  <title>Mason Carter | Personal Website</title>
+  <meta name="description" content="Mason Carter’s personal site about car design, performance, and digital marketing at Fairfield University.">
+  <title>Mason Carter | The Garage</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="#top">Mason Carter</a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#profiles">Profiles</a>
-      </nav>
-    </div>
+  <header class="wrap site-header">
+    <a class="brand" href="#top"><span aria-hidden="true">MC</span> Mason Carter</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#links">Links</a>
+    </nav>
   </header>
 
-  <main id="top" class="wrap">
-    <section id="about" class="hero" aria-labelledby="name">
-      <div class="intro">
-        <p class="context">Fairfield University · Digital Marketing</p>
-        <h1 id="name">Mason<br>Carter<span>.</span></h1>
-        <p>I’m building this site for MKTG 2241 as a place to share my digital marketing coursework and connect online.</p>
-        <a class="button" href="#projects">View my work</a>
-      </div>
-      <figure>
-        <img src="images/city-skyline.jpg" alt="A city skyline with high-rise buildings under a cloudy sky" width="1200" height="738">
-      </figure>
-    </section>
-
-    <section id="projects" class="content-section">
-      <h2>Projects</h2>
-      <article class="project">
-        <h3>Personal Website</h3>
-        <p>For the A2 Creative Application, I put together a personal site with an image, section navigation, and profile links.</p>
-        <a href="https://github.com/masoncarter-source/Personal-Website">View the source code on GitHub</a>
-      </article>
-    </section>
-
-    <section id="profiles" class="content-section">
-      <h2>Find me online</h2>
-      <div class="profile-links">
-        <a class="button" href="https://github.com/masoncarter-source">GitHub</a>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <img src="images/garage-car.jpg" alt="Front view of a BMW with its headlights lit" width="1500" height="886" fetchpriority="high">
+      <div class="wrap hero-content">
+        <p class="eyebrow">Mason Carter’s personal site</p>
+        <h1 id="title">The Garage</h1>
+        <p>Car design, performance, and the stories behind the badge.</p>
+        <a class="button primary" href="#interests">Explore my interests</a>
       </div>
     </section>
+
+    <div class="wrap">
+      <section class="section about" id="about">
+        <h2>About me</h2>
+        <p>I’m Mason Carter. I built The Garage for my Digital Marketing course at Fairfield University. Cars are the focus of this project because their design, engineering, and branding give me three different ways to look at the same machine.</p>
+      </section>
+
+      <section class="section" id="interests">
+        <h2>Interests</h2>
+        <div class="interest-grid">
+          <article>
+            <h3>Car design</h3>
+            <p>Headlights, stance, and body lines can make a model recognizable from across a parking lot.</p>
+          </article>
+          <article>
+            <h3>Performance</h3>
+            <p>Tires, brakes, and weight distribution shape how a car feels as much as the engine does.</p>
+          </article>
+          <article>
+            <h3>Automotive branding</h3>
+            <p>A manufacturer’s racing history and the way it photographs its cars both shape what buyers expect.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="links">
+        <h2>Profiles</h2>
+        <div class="profiles">
+          <a class="button" href="https://github.com/masoncarter-source">My GitHub</a>
+          <a class="button" href="https://www.instagram.com/bmw/">BMW on Instagram</a>
+        </div>
+      </section>
+    </div>
   </main>
-
-  <footer class="wrap">Mason Carter · MKTG 2241</footer>
+  <footer class="wrap">Mason Carter · Fairfield University</footer>
 </body>
 </html>
